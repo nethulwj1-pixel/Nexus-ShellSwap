@@ -1,0 +1,37 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.8, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\LOQ\AppData\Local\Programs\Python\Python312\python.exe
+cachedir: .pytest_cache
+rootdir: D:\UNI STUFF\models\Nexus - ShellSwap
+plugins: anyio-4.16.0
+collecting ... collected 28 items
+
+tests/test_forecaster_and_validator.py::test_forecaster_trains_compares_baseline_and_ranks_queue PASSED [  3%]
+tests/test_forecaster_and_validator.py::test_validator_rejects_all_unsafe_rule_violations PASSED [  7%]
+tests/test_forecaster_and_validator.py::test_validator_accepts_valid_3_move_vacancy_chain PASSED [ 10%]
+tests/test_relocation.py::test_slow_mover_relocates_to_nearest_valid_empty_bin PASSED [ 14%]
+tests/test_relocation.py::test_fast_mover_prefers_non_demoting_destination PASSED [ 17%]
+tests/test_relocation.py::test_fast_mover_demotion_flagged_when_no_better_option PASSED [ 21%]
+tests/test_relocation.py::test_no_valid_destination_returns_none PASSED  [ 25%]
+tests/test_relocation.py::test_fast_mover_sku_set_picks_top_share_by_predicted_picks PASSED [ 28%]
+tests/test_relocation.py::test_approve_relocation_commits_move_and_logs_audit PASSED [ 32%]
+tests/test_relocation.py::test_reject_relocation_leaves_bins_unchanged_but_logs PASSED [ 35%]
+tests/test_relocation_chain.py::test_finds_profitable_backfill_chain_and_lands_occupant_on_its_hinge PASSED [ 39%]
+tests/test_relocation_chain.py::test_falls_back_to_independent_empty_bin_when_hinge_is_incompatible PASSED [ 42%]
+tests/test_relocation_chain.py::test_returns_none_when_item_has_nowhere_to_land_despite_a_profitable_chain PASSED [ 46%]
+tests/test_relocation_chain.py::test_fast_mover_demotion_warning_propagates_through_chain_path PASSED [ 50%]
+tests/test_relocation_chain.py::test_raises_value_error_when_bin_is_not_occupied PASSED [ 53%]
+tests/test_relocation_chain.py::test_approve_relocation_chain_commits_backfill_and_relocation_atomically PASSED [ 57%]
+tests/test_relocation_chain.py::test_reject_relocation_chain_leaves_every_bin_unchanged PASSED [ 60%]
+tests/test_rules_config.py::test_load_rule_config_defaults_when_unset PASSED [ 64%]
+tests/test_rules_config.py::test_save_and_load_rule_config_round_trip PASSED [ 67%]
+tests/test_rules_config.py::test_tighter_urgent_expiry_threshold_rejects_previously_fine_move PASSED [ 71%]
+tests/test_rules_config.py::test_solver_respects_custom_max_chain_depth PASSED [ 75%]
+tests/test_scenarios.py::test_all_four_reviewer_scenarios PASSED         [ 78%]
+tests/test_simulation.py::test_30_day_replay_is_deterministic_and_hits_kpi_targets PASSED [ 82%]
+tests/test_simulation.py::test_1000_chains_zero_rule_violations_with_edge_cases PASSED [ 85%]
+tests/test_simulation.py::test_stress_replays_and_progress_callback PASSED [ 89%]
+tests/test_solver_and_gate.py::test_solver_finds_proposal_chain_and_respects_no_chain PASSED [ 92%]
+tests/test_solver_and_gate.py::test_human_gate_reject_approve_and_stale_state PASSED [ 96%]
+tests/test_warehouse_gen.py::test_day0_warehouse_assumptions_and_safety PASSED [100%]
+
+======================= 28 passed in 285.39s (0:04:45) ========================

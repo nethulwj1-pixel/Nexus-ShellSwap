@@ -1,0 +1,175 @@
+{
+  "scenario_1_seasonal_peak_surge": {
+    "scenario": "1. Seasonal Surge",
+    "passed": true,
+    "peak_day_idx": 115,
+    "vacancy_bin_id": "D-50-21-4",
+    "chain_length": 5,
+    "net_delta_d_m": 1458.85,
+    "move_cost_m": 60.0,
+    "net_objective_m": 1398.85,
+    "estimated_exec_minutes": 20.0,
+    "plain_summary": "Vacancy at D-50-21-4 triggers a 5-move chain (~20 min). Net travel saved: +1458.8 m/day (move-effort cost: 60.0 m/day). Step 1: SKU-3962 (ZINC HEART LATTICE DOUBL) A-03-17-4 -> D-50-21-4 (demoted, -3.0 m/day) | Step 2: SKU-0016 (LUNCH BAG  BLACK SKULL.) D-47-16-3 -> A-03-17-4 (closer, +616.0 m/day) | Step 3: SKU-3812 (S/2 BEACH HUT TREASURE C) A-04-11-3 -> D-47-16-3 (demoted, -2.8 m/day) | Step 4: SKU-0626 (BICYCLE PUNCTURE REPAIR ) D-40-09-4 -> A-04-11-3 (closer, +722.8 m/day) | Step 5: SKU-0083 (BLUE HARMONICA IN BOX) D-46-18-4 -> D-40-09-4 (closer, +125.9 m/day)",
+    "moves": [
+      {
+        "step": 1,
+        "sku_id": "SKU-3962",
+        "from_bin": "A-03-17-4",
+        "to_bin": "D-50-21-4",
+        "expected_picks": 0.030326972214683025,
+        "d_old_m": 18.15,
+        "d_new_m": 118.65,
+        "benefit_m_per_day": -3.048
+      },
+      {
+        "step": 2,
+        "sku_id": "SKU-0016",
+        "from_bin": "D-47-16-3",
+        "to_bin": "A-03-17-4",
+        "expected_picks": 6.717563228788004,
+        "d_old_m": 109.85,
+        "d_new_m": 18.15,
+        "benefit_m_per_day": 616.001
+      },
+      {
+        "step": 3,
+        "sku_id": "SKU-3812",
+        "from_bin": "A-04-11-3",
+        "to_bin": "D-47-16-3",
+        "expected_picks": 0.030326972214683025,
+        "d_old_m": 17.3,
+        "d_new_m": 109.85,
+        "benefit_m_per_day": -2.807
+      },
+      {
+        "step": 4,
+        "sku_id": "SKU-0626",
+        "from_bin": "D-40-09-4",
+        "to_bin": "A-04-11-3",
+        "expected_picks": 9.644389411643708,
+        "d_old_m": 92.25,
+        "d_new_m": 17.3,
+        "benefit_m_per_day": 722.847
+      },
+      {
+        "step": 5,
+        "sku_id": "SKU-0083",
+        "from_bin": "D-46-18-4",
+        "to_bin": "D-40-09-4",
+        "expected_picks": 7.559122397377574,
+        "d_old_m": 108.9,
+        "d_new_m": 92.25,
+        "benefit_m_per_day": 125.859
+      }
+    ]
+  },
+  "scenario_2_constraint_safety": {
+    "scenario": "2. Constraint Safety",
+    "passed": true,
+    "blocked_aisle": 1,
+    "injected_frozen_sku": "SKU-3429",
+    "vacancy_bin_id": "A-02-01-1",
+    "unsafe_temp_rejected": [
+      "TEMPERATURE_MISMATCH: SKU-3429 requires 'frozen' but A-02-01-1 is 'ambient'."
+    ],
+    "unsafe_aisle_rejected": [
+      "BLOCKED_SOURCE: Source bin A-01-01-1 (aisle 1) is blocked."
+    ],
+    "chain_proposed": true,
+    "chain_length": 5,
+    "plain_summary": "Vacancy at A-02-01-1 triggers a 5-move chain (~20 min). Net travel saved: +2073.0 m/day (move-effort cost: 60.0 m/day). Step 1: SKU-0002 (JUMBO BAG RED RETROSPOT) D-46-10-1 -> A-02-01-1 (closer, +1075.5 m/day) | Step 2: SKU-0061 (VINTAGE DOILY TRAVEL SEW) D-49-17-1 -> D-46-10-1 (closer, +76.2 m/day) | Step 3: SKU-3956 (PINK FAIRY CAKE COASTER) A-03-06-2 -> D-49-17-1 (demoted, -3.6 m/day) | Step 4: SKU-0010 (SMALL POPCORN HOLDER) D-46-08-2 -> A-03-06-2 (closer, +860.0 m/day) | Step 5: SKU-0052 (WOODEN FRAME ANTIQUE WHI) D-49-16-2 -> D-46-08-2 (closer, +65.0 m/day)",
+    "moves": [
+      {
+        "step": 1,
+        "sku_id": "SKU-0002",
+        "from_bin": "D-46-10-1",
+        "to_bin": "A-02-01-1",
+        "expected_picks": 11.150599380523996,
+        "d_old_m": 104.55,
+        "d_new_m": 8.1,
+        "benefit_m_per_day": 1075.475
+      },
+      {
+        "step": 2,
+        "sku_id": "SKU-0061",
+        "from_bin": "D-49-17-1",
+        "to_bin": "D-46-10-1",
+        "expected_picks": 8.058775034169779,
+        "d_old_m": 114.0,
+        "d_new_m": 104.55,
+        "benefit_m_per_day": 76.155
+      },
+      {
+        "step": 3,
+        "sku_id": "SKU-3956",
+        "from_bin": "A-03-06-2",
+        "to_bin": "D-49-17-1",
+        "expected_picks": 0.03521170173786131,
+        "d_old_m": 12.7,
+        "d_new_m": 114.0,
+        "benefit_m_per_day": -3.567
+      },
+      {
+        "step": 4,
+        "sku_id": "SKU-0010",
+        "from_bin": "D-46-08-2",
+        "to_bin": "A-03-06-2",
+        "expected_picks": 9.429371302496024,
+        "d_old_m": 103.9,
+        "d_new_m": 12.7,
+        "benefit_m_per_day": 859.959
+      },
+      {
+        "step": 5,
+        "sku_id": "SKU-0052",
+        "from_bin": "D-49-16-2",
+        "to_bin": "D-46-08-2",
+        "expected_picks": 6.562364525613465,
+        "d_old_m": 113.8,
+        "d_new_m": 103.9,
+        "benefit_m_per_day": 64.967
+      }
+    ]
+  },
+  "scenario_3_human_gate_atomicity": {
+    "scenario": "3. Human Gate",
+    "passed": true,
+    "vacancy_bin_id": "D-50-21-4",
+    "reject_audit_id": 2,
+    "approve_audit_id": 3,
+    "db_unchanged_after_reject": true,
+    "db_updated_after_approve": true,
+    "audit_entries": [
+      {
+        "id": 3,
+        "timestamp": "2026-12-14T15:34:29+00:00",
+        "action": "APPROVE",
+        "approver": "Shift Planner",
+        "vacancy_bin_id": "D-50-21-4",
+        "chain_json": "[{\"step\": 1, \"sku_id\": \"SKU-3242\", \"from_bin\": \"A-01-03-4\", \"to_bin\": \"D-50-21-4\", \"expected_picks\": 0.0348, \"d_old_m\": 7.65, \"d_new_m\": 118.65, \"benefit_m_per_day\": -3.867}, {\"step\": 2, \"sku_id\": \"SKU-0016\", \"from_bin\": \"D-47-16-3\", \"to_bin\": \"A-01-03-4\", \"expected_picks\": 7.3528, \"d_old_m\": 109.85, \"d_new_m\": 7.65, \"benefit_m_per_day\": 751.454}, {\"step\": 3, \"sku_id\": \"SKU-3962\", \"from_bin\": \"A-03-17-4\", \"to_bin\": \"D-47-16-3\", \"expected_picks\": 0.0348, \"d_old_m\": 18.15, \"d_new_m\": 109.85, \"benefit_m_per_day\": -3.194}, {\"step\": 4, \"sku_id\": \"SKU-0062\", \"from_bin\": \"D-45-09-4\", \"to_bin\": \"A-03-17-4\", \"expected_picks\": 7.6941, \"d_old_m\": 102.75, \"d_new_m\": 18.15, \"benefit_m_per_day\": 650.919}, {\"step\": 5, \"sku_id\": \"SKU-0015\", \"from_bin\": \"D-49-14-4\", \"to_bin\": \"D-45-09-4\", \"expected_picks\": 5.9552, \"d_old_m\": 113.4, \"d_new_m\": 102.75, \"benefit_m_per_day\": 63.423}]",
+        "net_delta_d_m": 1458.73,
+        "move_cost_m": 60.0,
+        "notes": "Scenario 3 Approve test"
+      },
+      {
+        "id": 2,
+        "timestamp": "2026-12-14T15:34:29+00:00",
+        "action": "REJECT",
+        "approver": "Shift Planner",
+        "vacancy_bin_id": "D-50-21-4",
+        "chain_json": "[{\"step\": 1, \"sku_id\": \"SKU-3242\", \"from_bin\": \"A-01-03-4\", \"to_bin\": \"D-50-21-4\", \"expected_picks\": 0.0348, \"d_old_m\": 7.65, \"d_new_m\": 118.65, \"benefit_m_per_day\": -3.867}, {\"step\": 2, \"sku_id\": \"SKU-0016\", \"from_bin\": \"D-47-16-3\", \"to_bin\": \"A-01-03-4\", \"expected_picks\": 7.3528, \"d_old_m\": 109.85, \"d_new_m\": 7.65, \"benefit_m_per_day\": 751.454}, {\"step\": 3, \"sku_id\": \"SKU-3962\", \"from_bin\": \"A-03-17-4\", \"to_bin\": \"D-47-16-3\", \"expected_picks\": 0.0348, \"d_old_m\": 18.15, \"d_new_m\": 109.85, \"benefit_m_per_day\": -3.194}, {\"step\": 4, \"sku_id\": \"SKU-0062\", \"from_bin\": \"D-45-09-4\", \"to_bin\": \"A-03-17-4\", \"expected_picks\": 7.6941, \"d_old_m\": 102.75, \"d_new_m\": 18.15, \"benefit_m_per_day\": 650.919}, {\"step\": 5, \"sku_id\": \"SKU-0015\", \"from_bin\": \"D-49-14-4\", \"to_bin\": \"D-45-09-4\", \"expected_picks\": 5.9552, \"d_old_m\": 113.4, \"d_new_m\": 102.75, \"benefit_m_per_day\": 63.423}]",
+        "net_delta_d_m": 1458.73,
+        "move_cost_m": 60.0,
+        "notes": "Scenario 3 Reject test"
+      }
+    ]
+  },
+  "scenario_4_no_chain_under_prohibitive_cost": {
+    "scenario": "4. No Chain Is a Valid Output",
+    "passed": true,
+    "vacancy_bin_id": "C-16-01-1",
+    "move_cost_per_move_m": 2926.11,
+    "chain_proposed": false,
+    "plain_summary": "Vacancy at C-16-01-1: solver correctly returned No Chain -- every candidate cascade's travel saving fails to clear the 2,926 m/day move-effort cost, so nothing is pushed to the planner and no bin assignment is touched. 'No chain' is itself a valid, tested solver output, not a failure mode."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "val_day_idx": 82,
+  "horizon_days": 7,
+  "gbr_mae": 0.2499,
+  "gbr_rmse": 0.5097,
+  "ma_mae": 0.2445,
+  "ma_rmse": 0.5044,
+  "gbr_top800_recall": 0.825,
+  "ma_top800_recall": 0.8137,
+  "gbr_beats_ma_mae": false,
+  "feature_importances": {
+    "mean_7d": 0.2227,
+    "mean_14d": 0.6412,
+    "mean_30d": 0.0753,
+    "mean_60d": 0.0214,
+    "std_14d": 0.01,
+    "max_7d": 0.0017,
+    "nonzero_14d": 0.0017,
+    "trend_7_30": 0.0056,
+    "ratio_7_30": 0.0073,
+    "trend_14_60": 0.0039,
+    "dow_sin": 0.0,
+    "dow_cos": 0.0,
+    "doy_sin": 0.0005,
+    "doy_cos": 0.0024,
+    "days_to_xmas": 0.0064
+  }
+}
